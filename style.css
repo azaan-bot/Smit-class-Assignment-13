@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.img1{
+    height: 50px;
+    width: 50px;
+}
+header{
+    height: 100px;
+    width: 100%;
+    border: 2px solid black;
+    background-color: #2d3e50;
+    display: flex;
+    gap: 20px;
+    box-sizing: border-box;
+    position: sticky;  
+}
+a{
+    color: white;
+    padding: 20px;
+    text-decoration: none;
+}
+ul li{
+    display: inline-block;
+    padding: 10px;
+}
+.dropdown {
+    position: absolute;
+    display: none;
+
+}
+#dropdown-btn:hover .dropdown{
+    display: block;
+}
+.dropdown li{
+    display: block;
+    background-color: white;
+    color: black;
+}
+
+
+a:hover{
+    background-color: black;
+    height: 16px;
+    color: white;
+}
+
+.img2{
+   padding: 20px;
+   height: 200px;
+
+}
+
+.container {
+    display: flex;
+    align-items: center;
+}
+.img3{
+    padding: 20px;
+    height: 200px;
+}
+.container2{
+    display: flex;
+    align-items:center;
+}
+.img4{
+    padding: 20px;
+    height: 200px;
+}
+.container3{
+    display: flex;
+    align-items: center;
+}
+.img5{
+    padding: 20px;
+    height: 200px;
+}
+.container4{
+    display: flex;
+    align-items: center;
+}
+.tasks{
+  text-align: center;
+  padding-bottom: 20px;
+}
+     table{
+        border: 2px solid black;
+        border-collapse: collapse;
+        margin: 0 auto;
+    width: 100%;
+text-align: center;
+     }
+
+th{
+    background-color: #2d3e50;
+}   
+footer{
+    border: 2px solid black;
+    height: 30px;
+    width: 100%;
+    background-color: #2d3e50;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    padding-top: 10px;
+}
+button{
+    position: fixed;
+    bottom: 60px;
+    right: 20px;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: #2d3e50;
+    border: none;
+}
+svg{
+    height: 30px;
+    fill: white;
+   
+}
+
+    
+    
+
+
+
+
+
+
